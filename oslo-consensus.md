@@ -42,7 +42,7 @@ others not run them). It should also make implementation simpler.
 ## `RELEASE_TESTING`
 
 The group felt that the use of author/release test scripts (POD testing, Perl
-Critic and so on) was mature and wide-spread enough that we could readonably
+Critic and so on) was mature and wide-spread enough that we could reasonably
 define an environment variable for this context.
 
 Different developers and systems are currently using a variety of different

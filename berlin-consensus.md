@@ -361,7 +361,7 @@ to ensure good governance and responsible administration.
    be at any point in time) was the initial choice for tie-breaker.
 
 6. No stable distribution should ship until some degree of stability is
-   verified (e.g. though a combination of smoke reports, dependency smokes,
+   verified (e.g. through a combination of smoke reports, dependency smokes,
    etc.); the choice of specific mechanisms were left to the discretion of
    maintainers.  The group called out one exception: emergency fixes to a
    broken stable release should proceed without delay.

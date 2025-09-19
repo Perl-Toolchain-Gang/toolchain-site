@@ -282,7 +282,7 @@ Additionally, we agreed that unused, inactive PAUSE IDs should be deleted
 and made available for reuse after a period of time.  Specifically, any
 PAUSE ID that ever uploaded anything must not be deleted (because the files
 exists on BackPAN under that PAUSE ID).  A login to PAUSE (or via a proxy
-like rt.pcan.org) is sufficient to indicate activity.  Inactive IDs will
+like rt.cpan.org) is sufficient to indicate activity.  Inactive IDs will
 not be deleted without a warning message about logging in to PAUSE.
 
 ### Automating CPAN directory cleanup

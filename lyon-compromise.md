@@ -8,7 +8,7 @@ behavior based on discussions at the Lyon QAH.  Participants: David Golden,
 Ricardo Signes, Karen Etheridge, Leon Timmermans, Peter Rabbitson and
 Graham Knop
 
-* version comparision should be done irrespective of the presence of
+* version comparison should be done irrespective of the presence of
   underscores in the string used to initialize the version object
 
 * underscore should no longer be used as a tuple separator in vstrings or
@@ -16,7 +16,7 @@ Graham Knop
   *characters* (not bytes) and converting to codepoints; any elements after
   the first must be in the range 0-999
 
-* numify/normal should produce a standarized string representation without
+* numify/normal should produce a standardized string representation without
   underscores
 
 * stringify should produce the best possible representation of the value
